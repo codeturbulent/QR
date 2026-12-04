@@ -37,7 +37,7 @@ Scan QR codes using:
 - Image file upload
 
 ## Technology
-- [qr-code-styling](https://github.com/Syk93/qr-code-styling)
+- [qr-code-styling](https://github.com/kozakdenys/qr-code-styling)
 - [qr-scanner](https://github.com/nimiq/qr-scanner)
 
 ## How to Run
